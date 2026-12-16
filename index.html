@@ -27,230 +27,149 @@
     <link rel="canonical" href="https://withlove.iamdavehawkins.com/">
     <script defer src="https://cloud.umami.is/script.js" data-website-id="99efd3af-3c2e-490e-adc0-aa7a12c5f68a"></script>
     
+    <!-- Meta Pixel (Dave Hawkins music) -->
+    <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '853422600146025');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=853422600146025&ev=PageView&noscript=1"></noscript>
+    <style>
+        :root { --ink:#000; --paper:#f6f6f6; --card:#fff; --rule:#ccc; --link:#00c; --muted:#666; --rust:#9B4A34; --denim:#4F6A89; }
+        * { box-sizing: border-box; }
+        body { font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.45; max-width: 620px; margin: 0 auto; padding: 12px 12px 60px; background: var(--paper); color: var(--ink); }
+        a { color: var(--link); } a:visited { color: #551a8b; }
+        a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+        h3 { font-size: 13px; margin: 22px 0 8px; background: #eee; padding: 4px 7px; border: 1px solid var(--rule); }
+        .small { font-size: 12px; color: var(--muted); }
+        .crumb { font-size: 12px; color: var(--muted); margin: 6px 0 0; }
+        .masthead { text-align: center; margin: 18px 0 14px; }
+        .masthead img { width: 200px; max-width: 60%; height: auto; border: 2px solid #333; box-shadow: 4px 4px 0 rgba(0,0,0,.15); display: block; margin: 0 auto 12px; }
+        .masthead h1 { font-size: 26px; margin: 0; letter-spacing: -0.5px; }
+        .masthead h2 { font-size: 14px; font-weight: normal; color: var(--muted); margin: 3px 0 0; }
+        .listen { display: grid; grid-template-columns: 1fr 1fr; border: 2px solid #333; background: var(--card); box-shadow: 4px 4px 0 rgba(0,0,0,.15); }
+        .listen a { text-align: center; font-weight: bold; font-size: 15px; color: var(--ink); text-decoration: none; padding: 15px 4px; border-left: 1px solid #333; border-top: 1px solid #333; }
+        .listen a:nth-child(odd) { border-left: none; }
+        .listen a:nth-child(-n+2) { border-top: none; }
+        .listen a:hover, .listen a:focus-visible { background: #333; color: #fff; }
+        .listen-note { text-align: center; font-size: 12px; color: var(--muted); margin: 9px 0 0; }
+        .listen-note a { color: var(--muted); }
+        .panel { border: 2px solid #333; background: #fffef5; padding: 14px; margin: 18px 0 0; text-align: center; }
+        .panel-title { font-weight: bold; font-size: 14px; margin: 0 0 6px; }
+        .panel-subtitle { font-size: 12px; color: var(--muted); font-style: italic; margin: 0 0 10px; }
+        .panel form { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
+        .panel input[type=email] { padding: 7px 8px; font-size: 14px; width: 210px; border: 1px solid #999; }
+        .panel input[type=submit] { padding: 7px 14px; font-size: 13px; cursor: pointer; }
+        .video { position: relative; aspect-ratio: 16 / 9; border: 2px solid #333; box-shadow: 4px 4px 0 rgba(0,0,0,.15); background: #000; }
+        .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+        .lyrics { background: var(--card); border: 1px solid var(--rule); padding: 12px 14px; font-size: 14px; }
+        .lyrics p { margin: 0 0 12px; } .lyrics p:last-child { margin: 0; }
+        .lyrics .chorus { border-left: 2px solid var(--rust); padding-left: 10px; font-style: italic; }
+        .player { background: var(--card); border: 2px solid #333; box-shadow: 4px 4px 0 rgba(0,0,0,.15); padding: 12px; }
+        .player-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+        .play { background: #ccc; border: 1px outset #999; padding: 5px 12px; font: inherit; font-size: 13px; font-weight: bold; cursor: pointer; }
+        .play:active { border-style: inset; } .play:hover { background: #222; color: #fff; }
+        .player audio { width: 100%; margin-top: 10px; }
+        #nowPlaying { margin-top: 8px; font-size: 13px; }
+        #nowPlaying .line { border-left: 2px solid #999; padding-left: 10px; font-style: italic; color: #444; margin-top: 4px; }
+        .footer { font-size: 12px; color: var(--muted); text-align: center; margin-top: 24px; }
+        /* the one moving thing: Dave's own lyric line crawling under the title */
+        .crawl { overflow: hidden; white-space: nowrap; margin: 10px 0 0; font-size: 13px; font-style: italic; color: var(--muted); }
+        .crawl span { display: inline-block; padding-left: 100%; animation: crawl 22s linear infinite; }
+        @keyframes crawl { to { transform: translateX(-100%); } }
+        @media (prefers-reduced-motion: reduce) { .crawl span { animation: none; padding-left: 0; } .crawl { white-space: normal; } }
+        .jump { text-align: center; font-size: 13px; margin: 12px 0 0; }
+        details.credits { margin-top: 10px; font-size: 13px; }
+        details.credits summary { cursor: pointer; }
+        details.credits table { border-collapse: collapse; margin-top: 6px; }
+        details.credits td { padding: 3px 12px 3px 0; vertical-align: top; }
+        details.credits td:first-child { color: var(--muted); }
+    </style>
     <link rel="icon" href="With Love - Album Cover.png" type="image/png">
 </head>
-<body bgcolor="#f0f0f0" text="#000000" link="#0000ff" vlink="#800080" alink="#ff0000">
+<body>
 
-<center>
+<p class="crumb"><a href="https://iamdavehawkins.com">dave hawkins</a> / <a href="https://halfaliveep.iamdavehawkins.com">half alive ep</a> / with love</p>
 
-<table width="100%" cellpadding="10" cellspacing="0" border="0">
-<tr><td bgcolor="#ffffff">
-
-<!-- HEADER -->
-<center>
-<table cellpadding="5" cellspacing="0" border="2">
-<tr><td bgcolor="#f8f8f8" align="center">
-<font size="1" color="#666666">&#9670; from the</font>
-<font size="2"><b><a href="https://halfaliveep.iamdavehawkins.com">HALF ALIVE EP</a></b></font>
-<font size="1" color="#666666">&#9670;</font>
-</td></tr>
-</table>
-<font size="1" color="#999999">EST. 2026</font>
-</center>
-
-<hr size="1" noshade>
-
-<!-- TITLE -->
-<center>
-<img src="With Love - Album Cover.png" alt="With Love Single Art" width="120" border="2">
-<br><br>
-<font size="5"><b>WITH LOVE</b></font>
-<br>
-<font size="2" color="#666666">Dave Hawkins &bull; Denver, CO</font>
-<br><br>
-<marquee behavior="scroll" direction="left" scrollamount="2" width="100%">
-<font size="2" color="#999999"><i>&#9834; a custom treatment for you, calculated with love &#9834;</i></font>
-</marquee>
-</center>
-
-<hr size="3" width="80%" noshade>
-
-<!-- PLAYER -->
-<fieldset>
-<legend><font size="2"><b>&#9658; LISTEN + DOWNLOAD (FREE)</b></font></legend>
-<br>
-<center>
-<table cellpadding="5" cellspacing="0" border="0">
-<tr>
-<td bgcolor="#e0e0e0">
-<button onclick="toggleAudio()"><font size="3"><b>&#9658; PLAY</b></font></button>
-</td>
-<td bgcolor="#ffe0e0">
-<a href="01 With Love.wav" download><font size="2"><b>&#11015; DOWNLOAD WAV</b></font></a>
-</td>
-<td bgcolor="#e0e0ff">
-<button onclick="showCredits()"><font size="2">&#9432; CREDITS</font></button>
-</td>
-</tr>
-</table>
-<br>
-<audio id="audio" controls>
-    <source src="01 With Love.wav" type="audio/wav">
-    Your browser does not support the audio element.
-</audio>
-</center>
-<br>
-</fieldset>
-
-<!-- NOW PLAYING -->
-<div id="nowPlaying" style="display:none;">
-<table width="100%" cellpadding="8" cellspacing="0" border="1" bgcolor="#ffffcc">
-<tr><td>
-<font size="2">
-<b>&#9835; NOW PLAYING:</b> With Love
-&nbsp;|&nbsp;
-<tt><span id="currentTime">0:00</span> / <span id="totalTime">4:02</span></tt>
-</font>
-<br><br>
-<blockquote>
-<font size="3" color="#333333"><i><span id="lyricsDisplay">[ lyrics coming... ]</span></i></font>
-</blockquote>
-</td></tr>
-</table>
+<div class="masthead">
+    <img src="With Love - Album Cover.png" alt="With Love cover art">
+    <h1>with love</h1>
+    <h2>dave hawkins &middot; denver, co</h2>
+    <p class="crawl" aria-hidden="true"><span>&#9834; a custom treatment for you, calculated with love &#9834;</span></p>
 </div>
 
-<br>
+<div class="listen" aria-label="Listen to With Love">
+    <a href="https://open.spotify.com/track/73jKsH5POe9KbizwUWvz8V?context=spotify:playlist:57yZolIWjYnx2j8qVNhbcm&si=1ca5177b7b914a09" target="_blank" rel="noopener" data-song="With Love">spotify</a>
+    <a href="https://music.apple.com/us/album/with-love/1846230728?i=1846230729" target="_blank" rel="noopener" data-song="With Love">apple music</a>
+    <a href="https://music.youtube.com/watch?v=83h_W4lp4x8" target="_blank" rel="noopener" data-song="With Love">youtube music</a>
+    <a href="https://iamdavehawkins.bandcamp.com/track/with-love" target="_blank" rel="noopener" data-song="With Love">bandcamp</a>
+</div>
+<p class="jump"><a href="#video">music video</a> &middot; <a href="#lyrics">lyrics</a> &middot; <a href="#listen">free download</a></p>
 
-<!-- VIDEO -->
-<fieldset>
-<legend><font size="2"><b>&#127916; MUSIC VIDEO</b></font></legend>
-<br>
-<center>
-<font size="2">&#8594; <a href="https://youtu.be/aEHIni3-naY" target="_blank" rel="noopener">Watch on YouTube</a> &#8592;</font>
-<br><br>
-<iframe width="100%" height="200" src="https://www.youtube.com/embed/aEHIni3-naY" title="With Love - Dave Hawkins (Official Music Video)" frameborder="1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</center>
-<br>
-</fieldset>
+<div class="panel">
+    <p class="panel-title">join the mailing list</p>
+    <p class="panel-subtitle">get notified of new releases + connect off social media</p>
+    <form action="https://buttondown.com/api/emails/embed-subscribe/iamdavehawkins" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/iamdavehawkins', 'popupwindow')">
+        <input type="email" name="email" aria-label="Email" placeholder="your@email.com" required>
+        <input type="submit" value="subscribe">
+        <input type="hidden" value="1" name="embed">
+    </form>
+</div>
 
-<br>
+<h3 id="video">music video</h3>
+<div class="video"><iframe loading="lazy" src="https://www.youtube.com/embed/aEHIni3-naY" title="With Love - Dave Hawkins (Official Music Video)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
-<!-- NEWSLETTER -->
-<table width="100%" cellpadding="10" cellspacing="0" border="2" bgcolor="#e8f4e8">
-<tr><td>
-<font size="2"><b>&#9993; JOIN THE MAILING LIST</b></font>
-<hr size="1">
-<form action="https://buttondown.com/api/emails/embed-subscribe/iamdavehawkins" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/iamdavehawkins', 'popupwindow')">
-    <label for="email"><font size="2">Email:</font></label>
-    <input type="email" name="email" id="email" placeholder="your@email.com" size="25">
-    <input type="submit" value="&#10003; Subscribe">
-    <input type="hidden" value="1" name="embed">
-</form>
-<font size="1" color="#666666"><i>get notified of new releases + connect off social media</i></font>
-</td></tr>
-</table>
-
-<br>
-
-<!-- STREAMING LINKS -->
-<table width="100%" cellpadding="8" cellspacing="0" border="2" bgcolor="#fff0e0">
-<tr><td>
-<font size="2"><b>&#9733; SUPPORT DIRECTLY</b></font>
-<hr size="1">
-<font size="3"><a href="https://iamdavehawkins.bandcamp.com/track/with-love" target="_blank" rel="noopener">&#9834; Bandcamp</a></font>
-<font size="1"> &mdash; pay what you want</font>
-</td></tr>
-</table>
-
-<br>
-
-<table width="100%" cellpadding="8" cellspacing="0" border="2" bgcolor="#f0f0f0">
-<tr><td>
-<font size="2"><b>&#128176; STREAM FROM A BILLIONAIRE</b></font>
-<hr size="1">
-<font size="2">
-&#8226; <a href="https://open.spotify.com/track/73jKsH5POe9KbizwUWvz8V?context=spotify:playlist:57yZolIWjYnx2j8qVNhbcm&si=1ca5177b7b914a09" target="_blank" rel="noopener">Spotify</a><br>
-&#8226; <a href="https://music.apple.com/us/album/with-love-single/1846230728" target="_blank" rel="noopener">Apple Music</a><br>
-&#8226; <a href="https://youtu.be/83h_W4lp4x8" target="_blank" rel="noopener">YouTube Music</a>
-</font>
-</td></tr>
-</table>
-
-<br>
-
-<!-- LYRICS -->
-<fieldset>
-<legend><font size="2"><b>&#128214; LYRICS</b></font></legend>
-<blockquote>
-<table width="100%" cellpadding="8" cellspacing="0" border="0">
-<tr><td bgcolor="#fafafa">
-<font size="2">
-look at what she is wearing, your beautiful eyes<br>
+<h3 id="lyrics">lyrics</h3>
+<div class="lyrics">
+<p>look at what she is wearing, your beautiful eyes<br>
 taste how a michelin star shines, the perfect night<br>
-don't worry wake up early exercise
-<br><br>
-listen to what we are saying, your beautiful ears<br>
+don't worry wake up early exercise</p>
+<p>listen to what we are saying, your beautiful ears<br>
 the things around you are breaking, but don't be scared<br>
-we have the things that you need, and we'll be there
-</font>
-</td></tr>
-</table>
-
-<table width="100%" cellpadding="10" cellspacing="0" border="1" bgcolor="#f0f8ff">
-<tr><td align="center">
-<font size="3" color="#333399"><i>
-so just take your time<br>
+we have the things that you need, and we'll be there</p>
+<p class="chorus">so just take your time<br>
 we'll be right outside<br>
 i will always wait for you<br>
-<br>
-&#9733; &#9733; &#9733;<br>
-<br>
 see the colors shine<br>
 let it fill your mind<br>
-something sparkling something new
-</i></font>
-</td></tr>
-</table>
-
-<table width="100%" cellpadding="8" cellspacing="0" border="0">
-<tr><td bgcolor="#fafafa">
-<font size="2">
-feel the touch of the fabric, your beautiful skin<br>
+something sparkling something new</p>
+<p>feel the touch of the fabric, your beautiful skin<br>
 atomic purified air, please breathe deeply my friend<br>
-no hesitation the cleansing now begins
-<br><br>
-you feel the nutrients working, your beautiful blood<br>
+no hesitation the cleansing now begins</p>
+<p>you feel the nutrients working, your beautiful blood<br>
 a custom treatment for you, calculated with love<br>
-we guarantee, your youth will be restored
-</font>
-</td></tr>
-</table>
-</blockquote>
-</fieldset>
+we guarantee, your youth will be restored</p>
+</div>
 
-<br>
+<h3 id="listen">listen + download (free)</h3>
+<div class="player">
+    <div class="player-row">
+        <button class="play" onclick="toggleAudio()">&#9654; play</button>
+        <a href="01 With Love.wav" download>download wav</a>
+        <span class="small">bandcamp is pay what you want</span>
+    </div>
+    <audio id="audio" controls preload="none">
+        <source src="01 With Love.wav" type="audio/wav">
+    </audio>
+    <div id="nowPlaying" hidden>
+        <b>now playing:</b> With Love &middot; <span id="currentTime">0:00</span> / <span id="totalTime">4:02</span>
+        <div class="line" id="lyricsDisplay"></div>
+    </div>
+    <details class="credits">
+        <summary>credits</summary>
+        <table>
+            <tr><td>mixed by</td><td>Sean Kenney, Dad Mode Audio</td></tr>
+            <tr><td>mastered by</td><td>Kevin Embleton</td></tr>
+            <tr><td>drums, bass guitar</td><td>Derek Swink</td></tr>
+        </table>
+    </details>
+</div>
 
-<!-- CREDITS -->
-<details>
-<summary><font size="2"><b>&#9881; CREDITS</b></font></summary>
-<table width="100%" cellpadding="8" cellspacing="0" border="1">
-<tr bgcolor="#e0e0e0"><th align="left">Role</th><th align="left">Name</th></tr>
-<tr bgcolor="#ffffff"><td><font size="2">Mixed by</font></td><td><font size="2">Sean Kenney, Dad Mode Audio</font></td></tr>
-<tr bgcolor="#f8f8f8"><td><font size="2">Mastered by</font></td><td><font size="2">Kevin Embleton</font></td></tr>
-<tr bgcolor="#ffffff"><td><font size="2">Drums</font></td><td><font size="2">Derek Swink</font></td></tr>
-<tr bgcolor="#f8f8f8"><td><font size="2">Bass Guitar</font></td><td><font size="2">Derek Swink</font></td></tr>
-</table>
-</details>
-
-<hr size="2" noshade>
-
-<!-- FOOTER -->
-<center>
-<font size="1" color="#cccccc">*&nbsp;&nbsp;.&nbsp;&nbsp;*&nbsp;&nbsp;&nbsp;.&nbsp;&nbsp;&nbsp;&nbsp;*&nbsp;&nbsp;.&nbsp;&nbsp;*</font>
-<br><br>
-<font size="1"><a href="https://iamdavehawkins.com">← back to all music</a></font>
-<br><br>
-<font size="1" color="#999999">&copy; 2026 Dave Hawkins</font>
-</center>
-
-<marquee behavior="alternate" scrollamount="1" width="100%">
-<font size="1" color="#cccccc">&#9733; &#9733; &#9733; thank you for listening &#9733; &#9733; &#9733;</font>
-</marquee>
-
-</td></tr>
-</table>
-
-</center>
+<div class="footer"><a href="https://iamdavehawkins.com">&larr; back to all music</a> &middot; &copy; 2026 dave hawkins</div>
 
 <script>
 const audio = document.getElementById('audio');
@@ -319,14 +238,14 @@ function updateLyrics(time) {
 function toggleAudio() {
     if (audio.paused) {
         audio.play();
-        nowPlaying.style.display = 'block';
+        nowPlaying.hidden = false;
     } else {
         audio.pause();
     }
 }
 
 audio.addEventListener('play', function() {
-    nowPlaying.style.display = 'block';
+    nowPlaying.hidden = false;
 });
 
 audio.addEventListener('timeupdate', function() {
@@ -338,15 +257,29 @@ audio.addEventListener('timeupdate', function() {
 });
 
 audio.addEventListener('ended', function() {
-    nowPlaying.style.display = 'none';
+    nowPlaying.hidden = true;
     currentLyricIndex = -1;
     lyricsDisplay.textContent = '';
 });
 
-function showCredits() {
-    alert("With Love - Credits\n\nMixed by: Sean Kenney, Dad Mode Audio\nMastered by: Kevin Embleton\nDrums: Derek Swink\nBass Guitar: Derek Swink");
-}
 </script>
 
+<script>
+// Listen-out tracking: streaming taps feed the ads pixel (ViewContent), Bandcamp is logged separately.
+(function(){
+  var DSP=[['open.spotify.com','spotify'],['music.apple.com','apple music'],['music.youtube.com','youtube music'],['tidal.com','tidal'],['music.amazon.com','amazon music']];
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]'); if(!a) return;
+    var h=a.href, song=a.getAttribute('data-song')||'With Love', where=null;
+    for(var i=0;i<DSP.length;i++){ if(h.indexOf(DSP[i][0])>-1){ where=DSP[i][1]; break; } }
+    try{
+      if(where){ if(window.fbq) fbq('track','ViewContent',{content_name:song,content_category:'stream',platform:where});
+                 if(window.umami) umami.track('listen-out',{platform:where,song:song}); }
+      else if(h.indexOf('bandcamp.com')>-1){ if(window.fbq) fbq('trackCustom','BandcampClick',{content_name:song});
+                 if(window.umami) umami.track('listen-out',{platform:'bandcamp',song:song}); }
+    }catch(err){}
+  });
+})();
+</script>
 </body>
 </html>
